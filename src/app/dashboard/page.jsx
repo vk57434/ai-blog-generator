@@ -69,12 +69,12 @@ export default function Dashboard() {
             </h1>
             <p className="text-slate-400 text-sm mt-1">Generate amazing AI-powered blog posts</p>
           </div>
-          <button
-            onClick={() => router.back()}
+          <Link
+            href="/dashboard"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 transition-colors text-slate-300 hover:text-white text-sm"
           >
             ← Back
-          </button>
+          </Link>
         </div>
       </div>
 
