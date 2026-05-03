@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { createUserWithEmailAndPassword } from "firebase/auth";
 import { stripe } from "../../lib/stripe";
-import { auth } from "../../../lib/firebase";
+import { auth } from "../../lib/firebase";
 
 
 
